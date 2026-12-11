@@ -6,6 +6,10 @@ Skill para Claude Code que remove marcas típicas de textos gerados por IA, deix
 
 ## Instalação
 
+### Uso direto no navegador (sem instalação)
+
+Para aplicar o pipeline completo (`humanizer-br` seguido do `aprofundador`) em capítulos ou rascunhos sem configurar diretórios locais, acesse a página para [rodar Humanizer-BR e Aprofundador online](https://socialistic.ai/pt-br/skill/humanizer-br-0e1a4f?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink).
+
 ### Método 1: Clonar direto no diretório de skills
 
 ```bash
