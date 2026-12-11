@@ -57,8 +57,8 @@ git clone https://github.com/carlosafjr-dev/humanizer-br.git ~/.claude/skills/hu
 mkdir -p ~/.claude/skills/humanizer-br
 cp skills/humanizer-br/SKILL.md ~/.claude/skills/humanizer-br/
 
-mkdir -p ~/.claude/skills/density-booster
-cp skills/density-booster/SKILL.md ~/.claude/skills/density-booster/
+mkdir -p ~/.claude/skills/aprofundador
+cp skills/aprofundador/SKILL.md ~/.claude/skills/aprofundador/
 ```
 
 ---
@@ -70,7 +70,7 @@ cp skills/density-booster/SKILL.md ~/.claude/skills/density-booster/
 Três arquivos precisam permanecer sincronizados:
 
 - `skills/humanizer-br/SKILL.md`
-- `skills/density-booster/SKILL.md`
+- `skills/aprofundador/SKILL.md`
 - `README.md`
 
 O campo `version:` no frontmatter YAML de cada SKILL.md deve ser atualizado no README.md sempre que houver mudanças.
